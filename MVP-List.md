@@ -1,10 +1,12 @@
-Song/Playlist CRUD
+iMusic is a music player web application.
 
-Search
+### 1. Song/Playlist CRUD
 
-Continuous play while navigating site
+### 2. Search
 
-Following playlists/Friending users
+### 3. Continuous play while navigating site
+
+### 4. Following playlists/Friending users
 
   - Bonus: Radio (shuffle play)
   - Bonus: Following playlists/Friending users
