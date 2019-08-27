@@ -25,7 +25,7 @@
 `artist  `      | string    | not null, indexed, unique
 `album  `      | string    | not null, indexed, unique
 `length` | integer    | not null
-`Genre` | string    | not null
+`genre` | string    | not null
 `created_at`   | datetime    | not null
 `updated_at`   | datetime    | not null
 
