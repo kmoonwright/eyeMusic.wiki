@@ -43,7 +43,14 @@ entities: {
         artist: 'Hot Chocolate',
         album: 'Hot Chocolate'
     }
-  }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+  },
+  session: { currentUserId: 808 }
 }
-}
+
 ```
