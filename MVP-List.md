@@ -1,15 +1,13 @@
-# MVP List
-    
-    Song/Playlist CRUD
+Song/Playlist CRUD
 
-    Search
+Search
 
-    Continuous play while navigating site
+Continuous play while navigating site
 
-    Following playlists/Friending users
+Following playlists/Friending users
 
-	- Bonus: Radio (shuffle play)
-	- Bonus: Following playlists/Friending users
-	- Bonus: Wave Forms
-	- Bonus: Likes / Comments / Follows
-	- Bonus: Explore Page
+  - Bonus: Radio (shuffle play)
+  - Bonus: Following playlists/Friending users
+  - Bonus: Wave Forms
+  - Bonus: Likes / Comments / Follows
+  - Bonus: Explore Page
