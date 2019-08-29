@@ -10,9 +10,9 @@
 | `created_at`     | datetime  | not null
 | `updated_at`     | datetime  | not null
 
-- index on ​username, unique: true
-- index on email, unique: true
-- index on session_token, unique: true
+- index on ​`username, unique: true`
+- index on `email, unique: true`
+- index on `session_token, unique: true`
 
 
 ## `songs`
@@ -21,17 +21,17 @@
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `title  `      | string    | not null, indexed, unique
-`length` | integer    | not null
-`genre` | string    | not null
-`artist_id  `      | integer    | not null, indexed, unique
-`album_id  `      | string    | not null, indexed, unique
+`artist_id  `      | integer    | not null, foreign key, indexed
+`album_id  `      | string    | not null, foreign key, indexed
+`length` | integer    |
+`genre` | string    |
 `created_at`   | datetime    | not null
 `updated_at`   | datetime    | not null
 
-- index on artist_id, unique: true
-- artist_id references artists
-- index on album_id, unique: true
-- album_id references albums
+- index on `artist_id, unique: true`
+- `artist_id` references `artists`
+- index on `album_id, unique: true`
+- `album_id` references `albums`
 
 ## `artists`
 
@@ -39,8 +39,9 @@
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `name  `      | string    | not null, indexed, unique
-`hometown` | string    | not null
-`years_active` | string    | not null
+`profile_img` | string    |
+`hometown` | string    |
+`years_active` | string    | 
 `created_at`   | datetime    | not null
 `updated_at`   | datetime    | not null
 
@@ -51,12 +52,14 @@
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `name  `      | string    | not null, indexed, unique
-`artist_id  `      | integer    | not null, indexed, unique
+`artist_id  `      | integer    | not null, foreign key, indexed
+`year  `      | integer    |
+`album_art  `      | string    |
 `created_at`   | datetime    | not null
 `updated_at`   | datetime    | not null
 
-- index on artist_id, unique: true
-- artist_id references artists
+- index on `artist_id, unique: true`
+- `artist_id` references `artists`
 
 ## `playlists`
 
@@ -64,12 +67,18 @@
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `title  `      | string    | not null, indexed, unique
-`author_id` | integer    | not null
+`author_id` | integer    | not null, foreign key, indexed
+`song_id` | integer    | not null, foreign key, indexed
+`playlist_id` | integer    | not null, foreign key, indexed
 `created_at`   | datetime    | not null
 `updated_at`   | datetime    | not null
 
-- author_id references users
-- index on playlist_id
+- `author_id` references `users`
+- index on `author_id`
+- `song_id` references `songs`
+- index on `song_id`
+- `playlist_id` references `playlists`
+- index on `playlist_id`
 
 
 
@@ -84,7 +93,7 @@
 `created_at`   | datetime    | not null
 `updated_at`   | datetime    | not null
 
-- song_id references songs
-- index on song_id
-- playlist_id references playlist
-- index on playlist_id
+- `song_id` references `songs`
+- index on `song_id`
+- `playlist_id` references `playlist`
+- index on `playlist_id`
