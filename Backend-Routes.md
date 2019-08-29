@@ -19,7 +19,12 @@
 - POST /api/playlists/:id/songs/:id - add a song to playlist
 - DELETE /api/playlists/:id/songs/:id - remove a song from playlist
 
+**`playlist_songs`**
+- POST /api/playlist_songs - add a song to a playlist
+- DELETE /api/playlist_songs/:id - remove a song from a playlist
+
 **`songs`**
+- GET /api/songs - returns all song
 - GET /api/songs/:id - returns a single song
 
 **`artists`**
