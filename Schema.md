@@ -15,23 +15,48 @@
 - index on session_token, unique: true
 
 
-
 ## `songs`
 
  column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `title  `      | string    | not null, indexed, unique
-`artist  `      | string    | not null, indexed, unique
-`album  `      | string    | not null, indexed, unique
 `length` | integer    | not null
 `genre` | string    | not null
+`artist_id  `      | integer    | not null, indexed, unique
+`album_id  `      | string    | not null, indexed, unique
 `created_at`   | datetime    | not null
 `updated_at`   | datetime    | not null
 
-- playlist_id references playlists
-- index on playlist_id
+- index on artist_id, unique: true
+- artist_id references artists
+- index on album_id, unique: true
+- album_id references albums
 
+## `artists`
+
+ column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`name  `      | string    | not null, indexed, unique
+`hometown` | string    | not null
+`years_active` | string    | not null
+`created_at`   | datetime    | not null
+`updated_at`   | datetime    | not null
+
+
+## `albums`
+
+ column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`name  `      | string    | not null, indexed, unique
+`artist_id  `      | integer    | not null, indexed, unique
+`created_at`   | datetime    | not null
+`updated_at`   | datetime    | not null
+
+- index on artist_id, unique: true
+- artist_id references artists
 
 ## `playlists`
 
