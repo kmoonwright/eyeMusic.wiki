@@ -8,7 +8,7 @@ Our components are organized as follows:
         - `SideNavbar` (Library, Playlists)
         - `Footer`
 
-The following routes, defined in App, will render components between NavBar, SideNavBar, and Footer.
+The following routes, defined in App, will render components below MusicPlayer, between NavBar, SideNavBar, and Footer.
 - `/`
     - `Splash`
 - `/login`
@@ -16,18 +16,18 @@ The following routes, defined in App, will render components between NavBar, Sid
 - `/signup`
     - `SessionForm`
 
-## Browse
+### Browse
 - `/browse/featured`
     - `BrowseIndex`
 - `/browse/genres`
 - `/browse/discover`
 
-## User
+### User
 - `/users/:userId`
     - `Profile`
     - `Playlists`
 
-## Library (SideNav)
+### Library (SideNav)
 - `/artist/:artistId`
     - `Artist`
 - `/album/:albumId`
