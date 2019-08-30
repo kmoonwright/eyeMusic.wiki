@@ -19,6 +19,12 @@ The following routes, defined in `App`, will render components below `MusicPlaye
 ### Search
 - `/search`
     - `SearchBar`
+- `/search/results/:searchText`
+    - `ResultIndex`
+
+### User
+- `/settings/:userId`
+    - `Profile`
 
 ### Browse
 - `/browse/featured`
@@ -27,11 +33,6 @@ The following routes, defined in `App`, will render components below `MusicPlaye
     - `BrowseIndex`
 - `/browse/discover`
     - `BrowseIndex`
-
-### User
-- `/users/:userId`
-    - `Profile`
-    - `Playlists`
 
 ### Library (SideNav)
 - `/artist/:artistId`
