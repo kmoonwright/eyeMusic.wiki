@@ -16,11 +16,17 @@ The following routes, defined in `App`, will render components below `MusicPlaye
 - `/signup`
     - `SessionForm`
 
+### Search
+- `/search`
+    - `SearchBar`
+
 ### Browse
 - `/browse/featured`
     - `BrowseIndex`
 - `/browse/genres`
+    - `BrowseIndex`
 - `/browse/discover`
+    - `BrowseIndex`
 
 ### User
 - `/users/:userId`
