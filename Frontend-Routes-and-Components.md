@@ -2,11 +2,38 @@ Our components are organized as follows:
 
 - `Root`
     - `App`
-        - `MusicPlayer`
-        - `NavBar` (Library, Browse, Radio)
-        - `Main`
-        - `SideNavbar` (Library, Playlists)
-        - `Footer`
+        - `NavBar`
+            - `MusicPlayer`
+            - `Controls`
+            - `SongInterface` (Song Info, Album Art)
+            - `Search`
+        - `Menu` (Library, For You, Browse, Radio)
+        - `Router`
+            - `Library`
+                - `Sidebar`
+                    - `NavItem` (Albums)
+                    - `NavItem` (Artists)
+                    - `NavItem` (Songs)
+                    - `NavItem` (Genres)
+                    - `PlaylistItem` (Custom Playlist)
+                    - `PlaylistItem` (Custom Playlist)
+                - `Main`
+                    - `ArtistIndex`
+                        - `ArtistSideBar`
+                            - `ArtistMenuItem`
+                            - `ArtistMenuItem`
+                        - `ArtistDetail`
+                    - `AlbumIndex`
+                        - `Album`
+                        - `Album`
+                        - `AlbumDetail`
+                    - `SongIndex`
+                        - `Song`
+                        - `Song`
+                        - `Song`
+            - `For You`
+            - `Browse`
+            - `Radio`
 
 The following routes, defined in `App`, will render components below `MusicPlayer` and `NavBar`, adjacent to `SideNavBar`, and above `Footer`.
 - `/`
