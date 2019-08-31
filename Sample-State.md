@@ -8,7 +8,7 @@
         email: 'email@email.com',
         password_digest: 'password',
         session_token: 'tokentoken',
-      }
+        }
     },
     playlists: {
       1: {
