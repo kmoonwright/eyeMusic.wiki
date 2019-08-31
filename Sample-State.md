@@ -26,24 +26,22 @@
       1: {
         id: 1,
         title: 'Too Hot',
-        author_id: 3,
+        artist_id: 3,
         },
       2: {
         id: 2,
         title: 'Traveling Without Moving',
-        author_id: 3,
+        artist_id: 3,
         }
     },
     artists: {
       1: {
-        id: 1,
+        id: 9,
         name: 'Jamiroquai',
-        author_id: 3,
         },
       2: {
-        id: 2,
+        id: 5,
         name: 'Carl Carlton',
-        author_id: 3,
         }
     },
     songs: {
