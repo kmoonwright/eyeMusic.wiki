@@ -22,6 +22,30 @@
         author_id: 3,
         }
     },
+    albums: {
+      1: {
+        id: 1,
+        title: 'Too Hot',
+        author_id: 3,
+        },
+      2: {
+        id: 2,
+        title: 'Traveling Without Moving',
+        author_id: 3,
+        }
+    },
+    artists: {
+      1: {
+        id: 1,
+        name: 'Jamiroquai',
+        author_id: 3,
+        },
+      2: {
+        id: 2,
+        name: 'Carl Carlton',
+        author_id: 3,
+        }
+    },
     songs: {
       4: {
         id: 1,
