@@ -21,7 +21,6 @@
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `title  `      | string    | not null, indexed, unique
-`artist_id  `      | integer    | not null, foreign key, indexed
 `album_id  `      | string    | not null, foreign key, indexed
 `length` | integer    |
 `genre` | string    |
@@ -39,7 +38,6 @@
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `name  `      | string    | not null, indexed, unique
-`profile_img` | string    |
 `hometown` | string    |
 `years_active` | string    | 
 `created_at`   | datetime    | not null
@@ -54,7 +52,6 @@
 `name  `      | string    | not null, indexed, unique
 `artist_id  `      | integer    | not null, foreign key, indexed
 `year  `      | integer    |
-`album_art  `      | string    |
 `created_at`   | datetime    | not null
 `updated_at`   | datetime    | not null
 
@@ -69,7 +66,6 @@
 `title  `      | string    | not null, indexed, unique
 `author_id` | integer    | not null, foreign key, indexed
 `song_id` | integer    | not null, foreign key, indexed
-`playlist_id` | integer    | not null, foreign key, indexed
 `created_at`   | datetime    | not null
 `updated_at`   | datetime    | not null
 
